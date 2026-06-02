@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<!--
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/JSP_Servlet/Html.html to edit this template
+-->
+<html>
+    <head>
+       <title>Conversor de Temperatura</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+
+<body>
+
+<h1>Conversor de Temperatura</h1>
+
+<form action="./TemperaturaServlet" method="post">
+
+    <label>Ingrese la temperatura:</label>
+    <br><br>
+
+    <input type="number" step="0.01" name="temperatura" required>
+    <br><br>
+
+    <label>Seleccione la conversión:</label>
+    <br><br>
+
+    <select name="conversion" required>
+        <option value="CF">Celsius a Fahrenheit</option>
+        <option value="FC">Fahrenheit a Celsius</option>
+        <option value="CK">Celsius a Kelvin</option>
+        <option value="KC">Kelvin a Celsius</option>
+    </select>
+
+    <br><br>
+
+    <input type="submit" value="Convertir">
+
+</form>
+
+<div style="margin-top:20px; color:gray;">
+    Ingresa un valor y selecciona el tipo de conversión.
+</div>
+
+</body>
+</html>
